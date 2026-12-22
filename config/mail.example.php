@@ -7,10 +7,10 @@
 return [
     'host'       => 'smtp.gmail.com',
     'port'       => 587,
-    'username'   => 'huesseleon@gmail.com',
-    'password'   => 'zyax zqhx cjmk ihkx',                 // <-- ISI dengan Sandi Aplikasi Gmail
+    'username'   => '',
+    'password'   => '',                 // <-- ISI dengan Sandi Aplikasi Gmail
     'encryption' => 'tls',
     'timeout'    => 10,                        // detik; batas tunggu SMTP agar halaman tidak menggantung
-    'from_email' => 'huesseleon@gmail.com',
+    'from_email' => '',
     'from_name'  => 'Ausora Web',
 ];
