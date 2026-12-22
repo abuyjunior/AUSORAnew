@@ -1,0 +1,8 @@
+config/mail.php
+api/config.php
+api/storage/avatars/*
+api/storage/docs/*
+!api/storage/avatars/index.html
+!api/storage/avatars/.htaccess
+!api/storage/docs/index.html
+!api/storage/docs/.htaccess
