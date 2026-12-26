@@ -1,8 +1,8 @@
 <div class="topbar-in">
-    <a class="brand" href="admin.php" aria-label="AUSORA beranda admin">
+    <a class="brand" href="<?= $brandHref ?>" aria-label="<?= $brandLabel ?>">
         <img class="brand-mark" src="assets/logoyaa.svg" width="45" height="45" alt="" aria-hidden="true">
         <span class="brand-name">AUSORA</span>
-        <span class="mode-tag admin" id="roleTag">Admin</span>
+        <?= $tagHtml ?>
     </a>
     <div class="topbar-right">
         <div class="usermenu" id="userMenu">
